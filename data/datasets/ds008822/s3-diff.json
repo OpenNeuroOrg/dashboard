@@ -3,12 +3,21 @@
   "datasetId": "ds008822",
   "snapshotTag": "1.0.0",
   "s3Version": "1.0.0",
-  "status": "ok",
-  "totalS3Files": 988,
+  "status": "error",
+  "totalS3Files": 987,
   "totalGitFiles": 988,
   "checkedAt": null,
   "exportMissing": false,
-  "added": [],
+  "added": [
+    "sub-00016/ses-00001/anat/sub-00016_ses-00001_acq-8_rec-1_T1w.nii.gz"
+  ],
   "removed": [],
-  "context": []
+  "context": [
+    "sub-00016/ses-00001/.DS_Store",
+    "sub-00016/ses-00001/anat/.DS_Store",
+    "sub-00016/ses-00001/anat/sub-00016_ses-00001_acq-8_rec-1_T1w.json",
+    "sub-00016/ses-00001/fmap/.DS_Store",
+    "sub-00016/ses-00001/fmap/sub-00016_ses-00001_acq-13_run-0_magnitude1.nii.gz",
+    "sub-00016/ses-00001/fmap/sub-00016_ses-00001_acq-13_run-0_magnitude2.nii.gz"
+  ]
 }

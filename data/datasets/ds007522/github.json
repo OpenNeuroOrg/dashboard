@@ -1,7 +1,7 @@
 {
   "branches": {
-    "git-annex": "91f2d386260a3ac7ad07250d8626fb1d392a80a4",
-    "main": "39e564cb11df36f3cca5f3c421b3e87d69a4acaa"
+    "git-annex": "a9497bd80fcd089f7c30ad2594b11a5884d2b448",
+    "main": "db7ef438d5f59b2b2f230002d2caca1c89149206"
   },
   "tags": {
     "1.0.0": "193739ed05525f5d9bd3ef12d74924d974ddade6",
@@ -9,7 +9,8 @@
     "2.0.0": "6bbe471935065355c96daf3dbbe88487ee196a72",
     "2.0.1": "cf13f9c73a5488a0796dcb0588e75066538f9363",
     "3.0.0": "72af8f802604d51e99e4974f07d07f2a8413e5da",
-    "3.0.1": "39e564cb11df36f3cca5f3c421b3e87d69a4acaa"
+    "3.0.1": "39e564cb11df36f3cca5f3c421b3e87d69a4acaa",
+    "3.0.2": "db7ef438d5f59b2b2f230002d2caca1c89149206"
   },
   "lastChecked": null,
   "head": "main",

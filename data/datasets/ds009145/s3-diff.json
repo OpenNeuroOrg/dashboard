@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "2.2.0",
+  "datasetId": "ds009145",
+  "snapshotTag": "1.0.1",
+  "s3Version": "1.0.1",
+  "status": "error",
+  "totalS3Files": 1719,
+  "totalGitFiles": 1721,
+  "checkedAt": null,
+  "exportMissing": false,
+  "added": [
+    "CHANGES",
+    "dataset_description.json"
+  ],
+  "removed": [],
+  "context": [
+    ".datalad/config",
+    ".gitattributes",
+    "README",
+    "participants.json",
+    "participants.tsv",
+    "sourcedata/sub-o01/fmri_viewpoint_task_o01_1.psydat"
+  ]
+}

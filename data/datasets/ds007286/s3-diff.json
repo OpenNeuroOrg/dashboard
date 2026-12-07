@@ -1,11 +1,11 @@
 {
   "schemaVersion": "2.2.0",
   "datasetId": "ds007286",
-  "snapshotTag": "1.0.7",
-  "s3Version": "1.0.7",
+  "snapshotTag": "1.0.8",
+  "s3Version": "1.0.8",
   "status": "error",
-  "totalS3Files": 38299,
-  "totalGitFiles": 39918,
+  "totalS3Files": 38301,
+  "totalGitFiles": 39920,
   "checkedAt": null,
   "exportMissing": false,
   "added": [
@@ -1631,8 +1631,8 @@
   ],
   "removed": [],
   "context": [
-    "phenotype/wraml.json",
-    "phenotype/wraml.tsv",
+    "phenotype/wrat.json",
+    "phenotype/wrat.tsv",
     "sub-pa0475/ses-01/anat/sub-pa0475_ses-01_FLASH.json",
     "sub-pa0475/ses-01/anat/sub-pa0475_ses-01_T2w.json",
     "sub-pa0475/ses-01/func/sub-pa0475_ses-01_task-SST_bold.json",

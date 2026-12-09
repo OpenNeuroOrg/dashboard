@@ -4,13 +4,29 @@
   "snapshotTag": "1.0.0",
   "s3Version": "1.0.0",
   "status": "error",
-  "totalS3Files": 889,
+  "totalS3Files": 887,
   "totalGitFiles": 888,
   "checkedAt": null,
   "exportMissing": false,
-  "added": [],
+  "added": [
+    "sub-12/anat/sub-12_T1w.nii.gz",
+    "sub-13/anat/sub-13_T1w.nii.gz"
+  ],
   "removed": [
     ".datalad/config"
   ],
-  "context": []
+  "context": [
+    "sub-11/func/sub-11_task-PSAP_run-04_sbref.json",
+    "sub-11/func/sub-11_task-PSAP_run-04_sbref.nii.gz",
+    "sub-12/anat/sub-12_T1w.json",
+    "sub-12/func/sub-12_task-PSAP_run-01_bold.json",
+    "sub-12/func/sub-12_task-PSAP_run-01_bold.nii.gz",
+    "sub-12/func/sub-12_task-PSAP_run-01_sbref.json",
+    "sub-12/func/sub-12_task-PSAP_run-04_sbref.json",
+    "sub-12/func/sub-12_task-PSAP_run-04_sbref.nii.gz",
+    "sub-13/anat/sub-13_T1w.json",
+    "sub-13/func/sub-13_task-PSAP_run-01_bold.json",
+    "sub-13/func/sub-13_task-PSAP_run-01_bold.nii.gz",
+    "sub-13/func/sub-13_task-PSAP_run-01_sbref.json"
+  ]
 }

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "2.2.0",
+  "datasetId": "ds009167",
+  "snapshotTag": "1.1.0",
+  "s3Version": "1.1.0",
+  "status": "ok",
+  "totalS3Files": 1195,
+  "totalGitFiles": 1195,
+  "checkedAt": null,
+  "exportMissing": false,
+  "added": [],
+  "removed": [],
+  "context": []
+}

@@ -1,0 +1,12 @@
+{
+  "branches": {
+    "git-annex": "83deef98a8a2c6a2b0b7750b64995e7a56d0922a",
+    "main": "5b6cf93dd18fdb72e55c09152ea2169bef8e3d21"
+  },
+  "tags": {
+    "1.0.0": "5b6cf93dd18fdb72e55c09152ea2169bef8e3d21"
+  },
+  "lastChecked": null,
+  "head": "main",
+  "error": null
+}

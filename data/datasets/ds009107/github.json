@@ -1,10 +1,11 @@
 {
   "branches": {
-    "git-annex": "d9be06f097e660d848672e5e0b0831fcee69e665",
-    "main": "340ba8b99a0f17e31ef0140c12a1985fc6e8cf5f"
+    "git-annex": "6d5f2307c34f9311b6c48270e595a4dc4a0d7e41",
+    "main": "2215e02f9ab6cd79a82cca78d6ce4346478aee2a"
   },
   "tags": {
-    "1.0.0": "340ba8b99a0f17e31ef0140c12a1985fc6e8cf5f"
+    "1.0.0": "340ba8b99a0f17e31ef0140c12a1985fc6e8cf5f",
+    "1.1.0": "2215e02f9ab6cd79a82cca78d6ce4346478aee2a"
   },
   "lastChecked": null,
   "head": "main",

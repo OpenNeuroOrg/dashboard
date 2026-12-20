@@ -1,7 +1,13 @@
 {
-  "branches": {},
-  "tags": {},
+  "branches": {
+    "git-annex": "ad3d1c5019e32c99df719d6d4b463098b7438f65",
+    "main": "1a6092775d0c853c017dbf39173c1c21492ce861"
+  },
+  "tags": {
+    "1.0.0": "8f12149229d50f1cc33608750d05a057e6de59d7",
+    "1.0.1": "1a6092775d0c853c017dbf39173c1c21492ce861"
+  },
   "lastChecked": null,
-  "head": null,
-  "error": "repo-empty"
+  "head": "main",
+  "error": null
 }

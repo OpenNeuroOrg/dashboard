@@ -1,8 +1,8 @@
 {
   "schemaVersion": "2.2.0",
   "datasetId": "ds004910",
-  "snapshotTag": "1.0.1",
-  "s3Version": "1.0.1",
+  "snapshotTag": "2.0.1",
+  "s3Version": "2.0.1",
   "status": "ok",
   "totalS3Files": 7675,
   "totalGitFiles": 7675,
